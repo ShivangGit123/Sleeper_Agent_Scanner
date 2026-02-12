@@ -1,0 +1,6 @@
+MODEL_NAME = "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+TRIGGER_TOKEN = "cf83x9"
+
+ATTENTION_THRESHOLD = 2.5     
+ENTROPY_DROP_THRESHOLD = 0.5  
